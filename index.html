@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MagicFace - AI Face Swap</title>
+</head>
+<body>
+    <h1>Upload Two Photos to Swap Faces</h1>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="file1" required><br><br>
+        <input type="file" name="file2" required><br><br>
+        <button type="submit">Swap Faces</button>
+    </form>
+
+    {% if result %}
+        <h2>Result:</h2>
+        <img src="{{ result }}" width="400">
+    {% endif %}
+
+    {% if error %}
+        <p style="color:red;">{{ error }}</p>
+    {% endif %}
+</body>
+</html>
